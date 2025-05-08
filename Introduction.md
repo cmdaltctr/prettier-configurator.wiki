@@ -7,3 +7,10 @@ The Prettier Configurator is a tool designed to simplify the process of creating
 *   **`js/ui.js`**: This module is responsible for all user interface aspects. It dynamically renders the configuration options, updates the example displays based on user interactions, and manages the overall visual appearance of the application, including theme switching.
 
 These modules work together to provide users with a seamless and intuitive experience when creating and customising Prettier configuration files.
+
+Specifically, this wiki tries to answer the following questions:
+
+* What are the main JavaScript files in the project?
+* What is the purpose of each file?
+* What are the key functions and data structures within each file?
+* How do the files interact with each other?
